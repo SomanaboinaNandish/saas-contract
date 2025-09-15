@@ -4,7 +4,7 @@ A modern React-based contract management system with AI-powered insights, built 
 
 🚀 Live Demo
 
-The application is deployed and accessible at: [saas-contract-2hjl25txg-nandishsomanaboina-8250s-projects.vercel.app]
+The application is deployed and accessible at: [https://saascontaract.netlify.app/]
 
 📋 Overview
 
