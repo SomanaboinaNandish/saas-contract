@@ -1,0 +1,20 @@
+[
+  {
+    "id": "c1",
+    "name": "Master Service Agreement 2025",
+    "parties": "Microsoft Corporation & ABC Corp",
+    "expiry": "2025-12-31",
+    "status": "Active",
+    "risk": "Medium",
+    "riskScore": 65
+  },
+  {
+    "id": "c2",
+    "name": "Network Services Agreement",
+    "parties": "TelNet Solutions & ABC Corp",
+    "expiry": "2025-10-10",
+    "status": "Renewal Due",
+    "risk": "High",
+    "riskScore": 85
+  }
+]

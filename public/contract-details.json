@@ -1,0 +1,142 @@
+{
+  "c1": {
+    "id": "c1",
+    "name": "Master Service Agreement 2025",
+    "parties": "Microsoft Corporation & ABC Corp",
+    "start": "2023-01-01",
+    "expiry": "2025-12-31",
+    "status": "Active",
+    "risk": "Medium",
+    "riskScore": 65,
+    "clauses": [
+      {
+        "id": "cl1",
+        "title": "Termination Clause",
+        "summary": "Either party may terminate with 90 days written notice. Immediate termination allowed for material breach.",
+        "confidence": 0.82
+      },
+      {
+        "id": "cl2",
+        "title": "Liability Limitation",
+        "summary": "Total liability capped at 12 months of fees paid under this agreement.",
+        "confidence": 0.87
+      },
+      {
+        "id": "cl3",
+        "title": "Data Protection",
+        "summary": "Strict compliance with GDPR and CCPA requirements for all personal data processing.",
+        "confidence": 0.91
+      },
+      {
+        "id": "cl4",
+        "title": "Service Level Agreement",
+        "summary": "99.9% uptime guarantee with penalties for service level breaches.",
+        "confidence": 0.78
+      }
+    ],
+    "insights": [
+      {
+        "id": "i1",
+        "risk": "High",
+        "message": "Liability cap excludes data breach costs and intellectual property violations.",
+        "recommendation": "Consider adding specific data breach liability coverage."
+      },
+      {
+        "id": "i2",
+        "risk": "Medium",
+        "message": "Contract auto-renews unless cancelled 60 days before expiry date.",
+        "recommendation": "Set calendar reminder for renewal decision 90 days before expiry."
+      },
+      {
+        "id": "i3",
+        "risk": "Low",
+        "message": "Termination clause provides adequate protection for both parties.",
+        "recommendation": "No immediate action required."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "e1",
+        "source": "Section 12.2 - Limitation of Liability",
+        "snippet": "In no event shall either party's total liability arising out of or related to this Agreement exceed the total amount paid by Customer to Company in the twelve (12) month period preceding the incident.",
+        "relevance": 0.91
+      },
+      {
+        "id": "e2",
+        "source": "Section 8.1 - Term and Termination",
+        "snippet": "This Agreement shall automatically renew for successive one-year periods unless either party provides written notice of non-renewal at least sixty (60) days prior to the end of the then-current term.",
+        "relevance": 0.89
+      },
+      {
+        "id": "e3",
+        "source": "Section 15.3 - Data Security",
+        "snippet": "Company shall implement and maintain appropriate technical and organizational security measures to protect Personal Data against unauthorized access, alteration, disclosure, or destruction.",
+        "relevance": 0.85
+      }
+    ]
+  },
+  "c2": {
+    "id": "c2",
+    "name": "Network Services Agreement",
+    "parties": "TelNet Solutions & ABC Corp",
+    "start": "2023-10-10",
+    "expiry": "2025-10-10",
+    "status": "Renewal Due",
+    "risk": "High",
+    "riskScore": 85,
+    "clauses": [
+      {
+        "id": "cl1",
+        "title": "Service Availability",
+        "summary": "Network uptime guarantee of 99.5% with limited remedies for outages.",
+        "confidence": 0.75
+      },
+      {
+        "id": "cl2",
+        "title": "Price Escalation",
+        "summary": "Annual price increases of up to 8% without customer consent required.",
+        "confidence": 0.92
+      },
+      {
+        "id": "cl3",
+        "title": "Early Termination",
+        "summary": "Customer liable for remaining term fees if terminated before contract end.",
+        "confidence": 0.88
+      }
+    ],
+    "insights": [
+      {
+        "id": "i1",
+        "risk": "High",
+        "message": "Aggressive price escalation clause allows significant annual increases.",
+        "recommendation": "Negotiate cap on annual price increases before renewal."
+      },
+      {
+        "id": "i2",
+        "risk": "High",
+        "message": "Early termination penalties are substantial and limit flexibility.",
+        "recommendation": "Seek to modify termination clause or add performance-based exit rights."
+      },
+      {
+        "id": "i3",
+        "risk": "Medium",
+        "message": "SLA remedies are limited compared to industry standards.",
+        "recommendation": "Push for stronger SLA credits and performance guarantees."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "e1",
+        "source": "Section 4.2 - Pricing",
+        "snippet": "Company may increase the fees for Services by up to eight percent (8%) annually upon thirty (30) days written notice to Customer.",
+        "relevance": 0.94
+      },
+      {
+        "id": "e2",
+        "source": "Section 6.1 - Early Termination",
+        "snippet": "If Customer terminates this Agreement prior to the end of the Term for reasons other than Company's material breach, Customer shall pay Company all remaining fees for the Term.",
+        "relevance": 0.87
+      }
+    ]
+  }
+}
